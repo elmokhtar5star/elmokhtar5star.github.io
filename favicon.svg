@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#0b1928"/>
-  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#c08a52" stroke-width="1.5"/>
-  <rect x="28" y="28" width="8" height="8" fill="none" stroke="#c08a52" stroke-width="1.5" transform="rotate(45 32 32)"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#e8dcc8">م</text>
-</svg>
