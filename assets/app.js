@@ -27,27 +27,77 @@
     input.addEventListener('input', apply);
   }
 
-  /* Download switch: the chef flips one book number in data/published.js.
-     A book opens only when its switch is 1 AND the PDF really exists. */
-  if (!window.PUBLISHED) return;
-  Array.prototype.slice.call(document.querySelectorAll('[data-download]')).forEach(function (tag) {
-    var num = tag.getAttribute('data-num');
-    if (String(window.PUBLISHED[num]) !== '1') return;
-    var file = tag.getAttribute('data-file');
-    if (!file) return;
-    var url = 'books/' + encodeURIComponent(file);
-    fetch(url, { method: 'HEAD' })
-      .then(function (r) {
-        if (!r.ok) return;
-        var a = document.createElement('a');
-        a.className = 'tag tag-live';
-        a.href = url;
-        a.setAttribute('download', '');
-        a.textContent = tag.getAttribute('data-label') || 'تحميل PDF';
-        tag.replaceWith(a);
+  /* A book opens when its switch in data/published.js is 1, or when a published
+     GitHub release tagged with its number exists. When a release exists its
+     first asset is the file; books/ stays as a fallback for a file uploaded the
+     old way. A book with neither shows nothing. */
+  var REPO = 'elmokhtar5star/elmokhtar5star.github.io';
+  var openTags = Array.prototype.slice.call(document.querySelectorAll('[data-download]'));
+
+  function showLink(tag, url) {
+    if (!/^https:\/\/github\.com\//.test(url) && url.indexOf('books/') !== 0) return;
+    var a = document.createElement('a');
+    a.className = 'tag tag-live';
+    a.href = url;
+    a.setAttribute('download', '');
+    a.textContent = tag.getAttribute('data-label') || 'تحميل PDF';
+    var row = tag.closest('.entry');
+    if (row) row.setAttribute('data-open-url', url);
+    tag.replaceWith(a);
+  }
+
+  function numFromTag(name) {
+    var m = String(name || '').match(/(\d{1,2})\s*$/);
+    if (!m) return '';
+    var n = parseInt(m[1], 10);
+    return n >= 1 && n <= 66 ? String(n) : '';
+  }
+
+  function applyOpenings(releaseUrls) {
+    openTags.forEach(function (tag) {
+      var num = String(tag.getAttribute('data-num') || '');
+      if (releaseUrls[num]) { showLink(tag, releaseUrls[num]); return; }
+      if (String((window.PUBLISHED || {})[num]) !== '1') return;
+      var file = tag.getAttribute('data-file');
+      if (!file) return;
+      var url = 'books/' + encodeURIComponent(file);
+      fetch(url, { method: 'HEAD' })
+        .then(function (r) { if (r.ok) showLink(tag, url); })
+        .catch(function () {});
+    });
+  }
+
+  var releaseUrls = {};
+  if (typeof fetch === 'function') {
+    fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', {
+      headers: { 'Accept': 'application/vnd.github+json' }
+    })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (list) {
+        (list || []).forEach(function (rel) {
+          if (!rel || rel.draft) return;
+          var num = numFromTag(rel.tag_name);
+          var asset = (rel.assets || [])[0];
+          if (num && asset && asset.browser_download_url) releaseUrls[num] = asset.browser_download_url;
+        });
       })
-      .catch(function () {});
-  });
+      .catch(function () {
+        /* Keep working if GitHub's API is rate limited or offline: reuse the
+           last good list this browser saw. */
+        try {
+          var cached = window.localStorage.getItem('openBooks');
+          if (cached) releaseUrls = JSON.parse(cached) || {};
+        } catch (e) {}
+      })
+      .then(function () {
+        try {
+          if (Object.keys(releaseUrls).length) window.localStorage.setItem('openBooks', JSON.stringify(releaseUrls));
+        } catch (e) {}
+        applyOpenings(releaseUrls);
+      });
+  } else {
+    applyOpenings(releaseUrls);
+  }
 })();
 
 /* Book details: every row opens its own details sheet. Nothing here
@@ -91,6 +141,31 @@
       elCover.hidden = false;
     } else {
       elCover.hidden = true;
+    }
+
+    var openUrl = row ? row.getAttribute('data-open-url') : '';
+    var status = document.getElementById('bd-status');
+    if (status) {
+      status.textContent = '';
+      var chip, note;
+      if (openUrl) {
+        chip = document.createElement('a');
+        chip.className = 'tag tag-live';
+        chip.href = openUrl;
+        chip.setAttribute('download', '');
+        chip.textContent = 'تحميل PDF';
+        note = 'الكتاب متاح للتحميل.';
+      } else {
+        chip = document.createElement('span');
+        chip.className = 'tag';
+        chip.textContent = 'قريبًا';
+        note = 'التحميل مقفول حاليًا — الكتاب هيتفتح لما نوافق عليه.';
+      }
+      status.appendChild(chip);
+      var noteEl = document.createElement('span');
+      noteEl.className = 'bd-note';
+      noteEl.textContent = note;
+      status.appendChild(noteEl);
     }
 
     lastBtn = btn;
