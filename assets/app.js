@@ -49,3 +49,62 @@
       .catch(function () {});
   });
 })();
+
+/* Book details: every row opens its own details sheet. Nothing here
+   touches the download switch; a closed book stays closed. */
+(function () {
+  var dlg = document.getElementById('book-dialog');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+
+  var elNum = document.getElementById('bd-num');
+  var elSec = document.getElementById('bd-section');
+  var elTitle = document.getElementById('bd-title');
+  var elMeta = document.getElementById('bd-meta');
+  var elBlurb = document.getElementById('bd-blurb');
+  var elCover = document.getElementById('bd-cover');
+  var lastBtn = null;
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('[data-details]') : null;
+    if (!btn) return;
+    e.preventDefault();
+
+    var row = btn.closest('.entry');
+    var shelf = row ? row.closest('.shelf') : null;
+    var num = btn.getAttribute('data-num') || '';
+    var titleEl = row ? row.querySelector('.entry-title') : null;
+    var metaEl = row ? row.querySelector('.entry-meta') : null;
+    var coverEl = row ? row.querySelector('.entry-cover') : null;
+
+    elNum.textContent = num.length === 1 ? '0' + num : num;
+    elSec.textContent = shelf ? (shelf.getAttribute('data-section') || '') : '';
+    elTitle.textContent = titleEl ? titleEl.textContent.trim() : '';
+    elMeta.textContent = metaEl ? metaEl.textContent.trim() : '';
+
+    var blurb = (window.BOOK_DETAILS && window.BOOK_DETAILS[num]) || '';
+    elBlurb.textContent = blurb;
+    elBlurb.hidden = !blurb;
+
+    if (coverEl && coverEl.getAttribute('src')) {
+      elCover.setAttribute('src', coverEl.getAttribute('src'));
+      elCover.setAttribute('alt', elTitle.textContent);
+      elCover.hidden = false;
+    } else {
+      elCover.hidden = true;
+    }
+
+    lastBtn = btn;
+    dlg.showModal();
+    dlg.focus();
+  });
+
+  dlg.addEventListener('click', function (e) {
+    if (e.target === dlg || (e.target.hasAttribute && e.target.hasAttribute('data-close'))) {
+      dlg.close();
+    }
+  });
+
+  dlg.addEventListener('close', function () {
+    if (lastBtn && lastBtn.focus) lastBtn.focus();
+  });
+})();
