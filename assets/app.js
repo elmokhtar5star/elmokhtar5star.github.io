@@ -47,7 +47,13 @@
   }
 
   function numFromTag(name) {
-    var m = String(name || '').match(/(\d{1,2})\s*$/);
+    /* Accept the number in English or Arabic-Indic digits, at the end of the
+       tag: "12", "book-12", "v12", "كتاب 12", "١٢". */
+    var s = String(name || '').replace(/[\u0660-\u0669\u06F0-\u06F9]/g, function (c) {
+      var base = c.charCodeAt(0) >= 0x06F0 ? 0x06F0 : 0x0660;
+      return String.fromCharCode(c.charCodeAt(0) - base + 48);
+    });
+    var m = s.match(/(\d{1,2})\s*$/);
     if (!m) return '';
     var n = parseInt(m[1], 10);
     return n >= 1 && n <= 66 ? String(n) : '';
