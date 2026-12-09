@@ -29,3 +29,47 @@
     ? 'الكتاب جزء من مكتبة ٨٦ مرجعًا في فنون الطهي والضيافة، هدية لوجه الله.'
     : 'This book is part of a library of 86 reference books on culinary arts and hospitality, a gift.';
 })();
+
+/* open state: when a published GitHub release exists for this book number,
+   swap the closed status for a real download link. No release keeps the page
+   exactly as written (closed). */
+(function () {
+  var st = document.querySelector('.bk-status');
+  var m = location.pathname.match(/\/book\/(\d{1,2})\.html$/);
+  if (!st || !m || typeof fetch !== 'function') return;
+  var num = String(parseInt(m[1], 10));
+  var ar = (document.documentElement.lang || '').indexOf('ar') === 0;
+  var REPO = 'elmokhtar5star/elmokhtar5star.github.io';
+  function digits(s) {
+    return String(s || '').replace(/[\u0660-\u0669\u06F0-\u06F9]/g, function (c) {
+      return String.fromCharCode(c.charCodeAt(0) - (c.charCodeAt(0) >= 0x06F0 ? 0x06F0 : 0x0660) + 48);
+    });
+  }
+  function open(url) {
+    if (!/^https:\/\/github\.com\//.test(url)) return;
+    while (st.firstChild) st.removeChild(st.firstChild);
+    var pill = document.createElement('span');
+    pill.className = 'bk-pill';
+    pill.textContent = ar ? 'متاح' : 'Available';
+    st.appendChild(pill);
+    st.appendChild(document.createTextNode(ar ? 'الكتاب متاح للتحميل الآن. ' : 'The book is available to download now. '));
+    var a = document.createElement('a');
+    a.className = 'btn';
+    a.href = url;
+    a.setAttribute('download', '');
+    a.textContent = ar ? 'تحميل PDF' : 'Download PDF';
+    st.appendChild(a);
+  }
+  fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', {
+    headers: { 'Accept': 'application/vnd.github+json' }
+  }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    var url = '';
+    (list || []).forEach(function (rel) {
+      if (!rel || rel.draft || url) return;
+      var t = digits(rel.tag_name).match(/(\d{1,2})\s*$/);
+      var asset = (rel.assets || [])[0];
+      if (t && String(parseInt(t[1], 10)) === num && asset && asset.browser_download_url) url = asset.browser_download_url;
+    });
+    if (url) open(url);
+  }).catch(function () {});
+})();
