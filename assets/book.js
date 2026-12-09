@@ -73,3 +73,17 @@
     if (url) open(url);
   }).catch(function () {});
 })();
+
+
+/* contact link in the book-page nav */
+(function () {
+  var nav = document.querySelector('nav.site-nav');
+  if (!nav) return;
+  if (nav.querySelector('a[href="/contact.html"]')) return;
+  var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var a = document.createElement('a');
+  a.href = '/contact.html';
+  a.textContent = en ? 'Contact' : 'تواصل';
+  var sw = nav.querySelector('.lang-switch');
+  if (sw) nav.insertBefore(a, sw); else nav.appendChild(a);
+})();
