@@ -685,3 +685,10 @@ a.tag-live:hover { color: var(--copper-dim); border-color: var(--copper); }
 }
 .bk-more { padding: 62px 0 70px; text-align: center; }
 .bk-more-lead { font-size: 19px; color: var(--ink); margin: 0 0 22px; }
+
+/* ---------- book: opening-date note + facebook follow ---------- */
+.bk-fb { margin: 26px 0 0; padding: 22px 24px 24px; border: 1px solid rgba(207,138,85,.45); background: rgba(207,138,85,.08); max-width: 660px; }
+.bk-fb-note { font-size: 17px; line-height: 1.95; color: rgba(246,238,226,.92); margin: 0 0 18px; }
+.bk-fb-btn { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-size: 15px; padding: 10px 20px; border: 1px solid var(--copper-soft); border-radius: 2px; color: #fdf7ec; background: transparent; text-decoration: none; transition: background .18s ease, border-color .18s ease; }
+.bk-fb-btn:hover { background: rgba(207,138,85,.2); border-color: #f0b478; color: #fff; }
+.bk-fb-btn svg { width: 11px; height: 17px; fill: currentColor; flex: none; }
