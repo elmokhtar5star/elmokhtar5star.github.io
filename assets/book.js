@@ -87,3 +87,34 @@
   var sw = nav.querySelector('.lang-switch');
   if (sw) nav.insertBefore(a, sw); else nav.appendChild(a);
 })();
+
+/* opening-date note + facebook follow button, under the share row of every book page */
+(function () {
+  var share = document.querySelector('.bk-share');
+  if (!share || document.querySelector('.bk-fb')) return;
+  var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var box = document.createElement('div');
+  box.className = 'bk-fb';
+  var note = document.createElement('p');
+  note.className = 'bk-fb-note';
+  note.textContent = en
+    ? 'The opening date of each book follows a guidance study plan from the chef in charge, published on his personal Facebook page. To know when a book opens, tap the Follow button below.'
+    : 'ميعاد فتح الكتاب سيكون حسب خطة استرشادية تعليمية من الشيف المسؤول خلال صفحته الشخصية على فيسبوك. لمعرفة ميعاد فتح الكتاب اضغط على زر المتابعة أدناه.';
+  var a = document.createElement('a');
+  a.className = 'bk-fb-btn';
+  a.href = 'https://www.facebook.com/Abomawada5star';
+  a.target = '_blank';
+  a.rel = 'noopener';
+  var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 320 512');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  var p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  p.setAttribute('d', 'M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z');
+  svg.appendChild(p);
+  a.appendChild(svg);
+  a.appendChild(document.createTextNode(en ? 'Follow on Facebook' : 'متابعة على فيسبوك'));
+  box.appendChild(note);
+  box.appendChild(a);
+  share.parentNode.insertBefore(box, share.nextSibling);
+})();
