@@ -1,0 +1,50 @@
+name: counter-patch
+on:
+  push:
+    paths:
+      - '.github/workflows/counter-patch.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch book pages
+        run: |
+          python3 - <<'PY'
+          import glob
+          HOST = 'https://abacus.jasoncameron.dev'
+          OLD = "connect-src 'self' https://api.github.com;"
+          NEW = "connect-src 'self' https://api.github.com " + HOST + ";"
+          csp = tag = seen_csp = seen_tag = 0
+          for f in sorted(glob.glob('book/*.html')) + sorted(glob.glob('en/book/*.html')):
+              s = open(f, encoding='utf-8').read()
+              o = s
+              if HOST in s:
+                  seen_csp += 1
+              elif OLD in s:
+                  s = s.replace(OLD, NEW, 1)
+                  csp += 1
+              else:
+                  print('NO-CSP', f)
+              depth = '../' if f.startswith('book/') else '../../'
+              if 'counter.js' in s:
+                  seen_tag += 1
+              elif s.count('</body>') == 1:
+                  s = s.replace('</body>', '<script src="%sassets/counter.js" defer></script>\n</body>' % depth, 1)
+                  tag += 1
+              else:
+                  print('NO-BODY', f)
+              if s != o:
+                  open(f, 'w', encoding='utf-8').write(s)
+          print('csp_added', csp, 'tag_added', tag, 'already_csp', seen_csp, 'already_tag', seen_tag)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "counter-patch"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "add visitor counter beacon to book pages"
+          git push
