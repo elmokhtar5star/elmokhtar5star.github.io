@@ -82,7 +82,7 @@
   if (nav.querySelector('a[href="/contact.html"]')) return;
   var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   var a = document.createElement('a');
-  a.href = '/contact.html';
+  a.href = en ? '/en/contact.html' : '/contact.html';
   a.textContent = en ? 'Contact' : 'تواصل';
   var sw = nav.querySelector('.lang-switch');
   if (sw) nav.insertBefore(a, sw); else nav.appendChild(a);
@@ -160,4 +160,22 @@
   story.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '-story.jpg');
   story.textContent = en ? 'Story 1080×1350' : 'ستوري ١٠٨٠×١٣٥٠';
   share.appendChild(story);
+})();
+
+/* English book pages: keep nav links and PWA metadata on the English version.
+   Arabic pages are untouched (guarded by lang). */
+(function () {
+  var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  if (!en) return;
+  var nav = document.querySelector('nav.site-nav');
+  if (nav) {
+    var books = nav.querySelector('a[href="#books"]');
+    if (books) books.setAttribute('href', '../#books');
+    var about = nav.querySelector('a[href="#about"]');
+    if (about) about.setAttribute('href', '../#about');
+  }
+  var title = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+  if (title) title.setAttribute('content', "Chef's Library");
+  var man = document.querySelector('link[rel="manifest"]');
+  if (man) man.setAttribute('href', '../manifest.json');
 })();
