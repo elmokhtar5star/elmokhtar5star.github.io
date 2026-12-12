@@ -1,0 +1,26 @@
+{
+  "id": "/en/",
+  "name": "Chef's Library — Chef Mohamed Elmokhtar",
+  "short_name": "Chef's Library",
+  "description": "The library of Chef Mohamed Elmokhtar: 86 books on world and professional cooking, in Arabic and English, a gift.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/en/",
+  "scope": "/en/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#14213d",
+  "theme_color": "#14213d",
+  "categories": ["books", "education", "food"],
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "The library", "short_name": "Library", "description": "Every book on one page", "url": "/en/#books", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "About the Chef", "short_name": "About", "description": "The chef's word about the library", "url": "/en/#about", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Contact", "short_name": "Contact", "description": "Contact page", "url": "/en/contact.html", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
