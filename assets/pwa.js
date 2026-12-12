@@ -15,7 +15,10 @@
         iosNote: 'In Safari: tap Share, then “Add to Home Screen”.',
         yes: 'Install',
         later: 'Later',
-        ok: 'OK'
+        ok: 'OK',
+        installed: 'Already on this device',
+        manualChrome: 'From the Chrome menu (⋮) choose “Install app” or “Add to Home screen”.',
+        manualSafari: 'In Safari: tap Share, then “Add to Home Screen”.'
       }
     : {
         title: 'خلّي المكتبة تطبيق على الموبايل',
@@ -23,7 +26,10 @@
         iosNote: 'في سفاري: اضغط زر المشاركة، وبعدها «إضافة إلى الشاشة الرئيسية».',
         yes: 'تثبيت',
         later: 'لاحقًا',
-        ok: 'تمام'
+        ok: 'تمام',
+        installed: 'التطبيق متثبت على جهازك',
+        manualChrome: 'من قائمة كروم (⋮) اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».',
+        manualSafari: 'في سفاري: اضغط زر المشاركة، وبعدها «إضافة إلى الشاشة الرئيسية».'
       };
 
   /* ---------- 1) السيرفس ووركر ---------- */
@@ -57,21 +63,24 @@
   var promptEvent = null;
 
   /* ---------- 2ب) بطاقة التثبيت الثابتة في الصفحة ----------
-     لو الصفحة فيها بطاقة مكتوبة في الـHTML، البانر العائم مبيظهرش خالص،
-     والبطاقة هي اللي بتشيل زرار التثبيت. نفس حدث beforeinstallprompt. */
+     الصفحة اللي فيها البطاقة مبيظهرش فيها البانر العائم.
+     البطاقة: الأيقونة + العنوان + سطر قصير + زرار التثبيت، ومفيش كلام تاني.
+     لو كروم مش باعت beforeinstallprompt، الزرار بيفضل ظاهر زي ما هو،
+     وأول ما يتداس بيظهر سطر واحد فيه خطوات التثبيت اليدوي. */
   var card = document.querySelector('[data-pwa-card]');
   var cardBtn = card ? card.querySelector('[data-pwa-install]') : null;
-  var cardHint = card ? card.querySelector('[data-pwa-hint]') : null;
-  var cardSteps = card ? card.querySelector('[data-pwa-steps]') : null;
-  var cardDone = card ? card.querySelector('[data-pwa-done]') : null;
+  var cardNote = card ? card.querySelector('[data-pwa-note]') : null;
 
-  /* ready: الزرار شغال | hint: نص إرشادي | steps: خطوات الآيفون | done: متثبت */
-  function setCard(state) {
-    if (!card) return;
-    if (cardBtn) cardBtn.hidden = state !== 'ready';
-    if (cardHint) cardHint.hidden = state !== 'hint';
-    if (cardSteps) cardSteps.hidden = state !== 'steps';
-    if (cardDone) cardDone.hidden = state !== 'done';
+  function cardSay(text) {
+    if (!cardNote) return;
+    cardNote.textContent = text;
+    cardNote.hidden = false;
+  }
+
+  function cardInstalled() {
+    if (!cardBtn) return;
+    cardBtn.textContent = T.installed;
+    cardBtn.disabled = true;
   }
 
   function promptInstall(done) {
@@ -177,10 +186,7 @@
   window.addEventListener('beforeinstallprompt', function (event) {
     event.preventDefault();
     promptEvent = event;
-    if (card) {
-      setCard('ready');
-      return;
-    }
+    if (card) return;
     show(false);
   });
 
@@ -188,7 +194,7 @@
     promptEvent = null;
     hide();
     writeHidden();
-    setCard('done');
+    cardInstalled();
   });
 
   /* سفاري على الآيفون مش بيبعت beforeinstallprompt: بنشرح الطريقة اليدوية. */
@@ -205,17 +211,18 @@
 
   /* ---------- 2ج) تشغيل بطاقة التثبيت ---------- */
   if (card) {
-    if (isStandalone()) {
-      setCard('done');
-    } else if (isIOS && isSafari) {
-      setCard('steps');
-    } else {
-      setCard('hint');
-    }
+    if (isStandalone()) cardInstalled();
 
     if (cardBtn) {
       cardBtn.addEventListener('click', function () {
-        promptInstall(function (result) { setCard(result); });
+        if (promptEvent) {
+          promptInstall(function (result) {
+            if (result === 'done') cardInstalled();
+            else cardSay(isIOS && isSafari ? T.manualSafari : T.manualChrome);
+          });
+          return;
+        }
+        cardSay(isIOS && isSafari ? T.manualSafari : T.manualChrome);
       });
     }
   }

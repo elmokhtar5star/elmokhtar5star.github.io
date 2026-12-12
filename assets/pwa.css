@@ -136,11 +136,19 @@
   color: var(--navy);
 }
 
-.pwa-card__note {
-  margin: 4px 0 0;
+.pwa-card__sub {
+  margin: 2px 0 0;
   font-size: 14px;
-  line-height: 1.65;
+  line-height: 1.5;
   color: var(--muted);
+}
+
+/* السطر اللي بيظهر بعد ما يدوس الزرار لما كروم مش باعت التثبيت */
+.pwa-card__note {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--copper-dim);
 }
 
 .pwa-card__btn {
@@ -158,6 +166,13 @@
 }
 
 .pwa-card__btn:hover { background: var(--navy-2); }
+
+.pwa-card__btn[disabled] {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--line-soft);
+  cursor: default;
+}
 
 @media (max-width: 560px) {
   .pwa-card { flex-wrap: wrap; gap: 12px; padding: 14px; }
