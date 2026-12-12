@@ -8,7 +8,7 @@
    ============================================================ */
 'use strict';
 
-var VERSION = 'v4';
+var VERSION = 'v5';
 var SHELL = 'chef-shell-' + VERSION;
 var PAGES = 'chef-pages-' + VERSION;
 var FILES = 'chef-files-' + VERSION;
