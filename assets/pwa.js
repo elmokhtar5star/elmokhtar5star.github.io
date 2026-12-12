@@ -56,6 +56,45 @@
   var banner = null;
   var promptEvent = null;
 
+  /* ---------- 2ب) بطاقة التثبيت الثابتة في الصفحة ----------
+     لو الصفحة فيها بطاقة مكتوبة في الـHTML، البانر العائم مبيظهرش خالص،
+     والبطاقة هي اللي بتشيل زرار التثبيت. نفس حدث beforeinstallprompt. */
+  var card = document.querySelector('[data-pwa-card]');
+  var cardBtn = card ? card.querySelector('[data-pwa-install]') : null;
+  var cardHint = card ? card.querySelector('[data-pwa-hint]') : null;
+  var cardSteps = card ? card.querySelector('[data-pwa-steps]') : null;
+  var cardDone = card ? card.querySelector('[data-pwa-done]') : null;
+
+  /* ready: الزرار شغال | hint: نص إرشادي | steps: خطوات الآيفون | done: متثبت */
+  function setCard(state) {
+    if (!card) return;
+    if (cardBtn) cardBtn.hidden = state !== 'ready';
+    if (cardHint) cardHint.hidden = state !== 'hint';
+    if (cardSteps) cardSteps.hidden = state !== 'steps';
+    if (cardDone) cardDone.hidden = state !== 'done';
+  }
+
+  function promptInstall(done) {
+    if (!promptEvent) {
+      if (done) done('hint');
+      return;
+    }
+    var ev = promptEvent;
+    promptEvent = null;
+    var choice = null;
+    try { ev.prompt(); } catch (e) {}
+    try { choice = ev.userChoice; } catch (e) {}
+    if (choice && typeof choice.then === 'function') {
+      choice.then(function (res) {
+        if (done) done(res && res.outcome === 'accepted' ? 'done' : 'hint');
+      }).catch(function () {
+        if (done) done('hint');
+      });
+    } else if (done) {
+      done('hint');
+    }
+  }
+
   function build(ios) {
     banner = document.createElement('div');
     banner.className = 'pwa-install';
@@ -124,6 +163,8 @@
   }
 
   function show(ios) {
+    /* الصفحة اللي فيها بطاقة ثابتة مش محتاجة البانر العائم */
+    if (card) return;
     if (isStandalone() || readHidden()) return;
     if (!banner) build(!!ios);
     banner.classList.add('is-on');
@@ -136,6 +177,10 @@
   window.addEventListener('beforeinstallprompt', function (event) {
     event.preventDefault();
     promptEvent = event;
+    if (card) {
+      setCard('ready');
+      return;
+    }
     show(false);
   });
 
@@ -143,6 +188,7 @@
     promptEvent = null;
     hide();
     writeHidden();
+    setCard('done');
   });
 
   /* سفاري على الآيفون مش بيبعت beforeinstallprompt: بنشرح الطريقة اليدوية. */
@@ -155,5 +201,22 @@
     window.addEventListener('load', function () {
       window.setTimeout(function () { show(true); }, 1500);
     });
+  }
+
+  /* ---------- 2ج) تشغيل بطاقة التثبيت ---------- */
+  if (card) {
+    if (isStandalone()) {
+      setCard('done');
+    } else if (isIOS && isSafari) {
+      setCard('steps');
+    } else {
+      setCard('hint');
+    }
+
+    if (cardBtn) {
+      cardBtn.addEventListener('click', function () {
+        promptInstall(function (result) { setCard(result); });
+      });
+    }
   }
 })();
