@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; manifest-src 'self'; worker-src 'self';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Press — Chef Mohamed Elmokhtar</title>
 <meta name="description" content="Articles and press material about Chef Mohamed Elmokhtar's library: 86 reference books on culinary arts and hospitality, more than 9,000 pages, published as a gift.">
@@ -21,6 +21,13 @@
 <link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/press.html">
 <link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/press.html">
 <link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/press.html">
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مكتبة الشيف">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../assets/pwa.css">
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://elmokhtar5star.github.io/en/press.html#press","url":"https://elmokhtar5star.github.io/en/press.html","name":"Press","inLanguage":"en","isPartOf":{"@id":"https://elmokhtar5star.github.io/#site"},"about":{"@id":"https://elmokhtar5star.github.io/#chef"},"description":"Articles and press material about Chef Mohamed Elmokhtar's library."}</script>
 </head>
@@ -69,5 +76,6 @@
   </div>
 </footer>
 <script src="../assets/counter.js" defer></script>
+<script src="../assets/pwa.js" defer></script>
 </body>
 </html>

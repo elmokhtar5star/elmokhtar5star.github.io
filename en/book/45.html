@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com https://abacus.jasoncameron.dev; base-uri 'none'; form-action 'none'; upgrade-insecure-requests; manifest-src 'self'; worker-src 'self';">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>The Syrian Kitchen | Chef Mohamed Elmokhtar</title>
 <meta name="description" content="The dishes of Aleppo, Damascus and Homs: kibbeh, mahshi, yabraq and muhammara, and sweets with cheese and clotted cream.">
@@ -25,6 +25,13 @@
 <link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/45.html">
 <link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/45.html">
 <link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/45.html">
+<link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مكتبة الشيف">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../assets/pwa.css">
 <link rel="stylesheet" href="../../assets/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "@id": "https://elmokhtar5star.github.io/en/book/45.html#book", "name": "The Syrian Kitchen", "url": "https://elmokhtar5star.github.io/en/book/45.html", "numberOfPages": 115, "image": "https://elmokhtar5star.github.io/covers/47-45.webp", "inLanguage": ["ar", "en"], "bookEdition": "الإصدار الأول 2027", "author": {"@type": "Person", "@id": "https://elmokhtar5star.github.io/#chef", "name": "Chef Mohamed Elmokhtar", "alternateName": "الشيف محمد المختار"}, "description": "The dishes of Aleppo, Damascus and Homs: kibbeh, mahshi, yabraq and muhammara, and sweets with cheese and clotted cream."}</script>
 <script src="../../assets/book.js" defer></script>
@@ -80,5 +87,6 @@
   </div>
 </footer>
 <script src="../../assets/counter.js" defer></script>
+<script src="../../assets/pwa.js" defer></script>
 </body>
 </html>
