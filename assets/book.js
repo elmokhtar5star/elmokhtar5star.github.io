@@ -153,4 +153,11 @@
   a.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '.jpg');
   a.textContent = en ? 'Book image' : 'صورة الكتاب للنشر';
   share.appendChild(a);
+
+  var story = document.createElement('a');
+  story.className = 'bk-share-poster bk-share-poster--story';
+  story.href = '/posters/' + ('0' + num).slice(-2) + '-story.jpg';
+  story.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '-story.jpg');
+  story.textContent = en ? 'Story 1080×1350' : 'ستوري ١٠٨٠×١٣٥٠';
+  share.appendChild(story);
 })();

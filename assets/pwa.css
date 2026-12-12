@@ -246,6 +246,33 @@
   text-decoration: none;
 }
 
+/* ---------- علامة «جديد» للكتب اللي اتفتحت من آخر زيارة ---------- */
+.entry-foot .tag-new {
+  background: var(--copper);
+  border-color: var(--copper);
+  color: #fff;
+  font-weight: 700;
+}
+[data-theme="dark"] .entry-foot .tag-new { color: #14213d; }
+
+.library-new {
+  margin: 12px 0 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--copper-dim);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.library-new::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--copper);
+  flex: none;
+}
+
 /* ---------- زرار الوضع الليلي (في نفس صف روابط الناف بار) ---------- */
 .theme-toggle {
   font-family: var(--serif);

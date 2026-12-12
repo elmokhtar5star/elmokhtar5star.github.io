@@ -92,11 +92,12 @@ function siteStrings() {
   }
 
   var releaseUrls = {};
+  var fromNetwork = false;
   if (typeof fetch === 'function') {
     fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', {
       headers: { 'Accept': 'application/vnd.github+json' }
     })
-      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (r) { fromNetwork = !!r.ok; return r.ok ? r.json() : []; })
       .then(function (list) {
         (list || []).forEach(function (rel) {
           if (!rel || rel.draft) return;
@@ -118,9 +119,63 @@ function siteStrings() {
           if (Object.keys(releaseUrls).length) window.localStorage.setItem('openBooks', JSON.stringify(releaseUrls));
         } catch (e) {}
         applyOpenings(releaseUrls);
+        markNew(releaseUrls, fromNetwork);
       });
   } else {
     applyOpenings(releaseUrls);
+  }
+
+  /* «جديد» — books that opened since this browser last looked at the library.
+     The release list above is already fetched, so nothing extra is requested and
+     nothing is stored anywhere but this browser. A first visit records the list
+     without marking anything. */
+  var SEEN_KEY = 'librarySeen';
+  var EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+
+  function newLine(n) {
+    if (EN) return n === 1 ? 'A new book has opened since your last visit' : n + ' new books have opened since your last visit';
+    if (n === 1) return 'فيه كتاب جديد اتفتح من آخر زيارة';
+    if (n === 2) return 'فيه كتابين جداد اتفتحوا من آخر زيارة';
+    if (n <= 10) return 'فيه ' + n + ' كتب جديدة اتفتحت من آخر زيارة';
+    return 'فيه ' + n + ' كتاب جديد اتفتحوا من آخر زيارة';
+  }
+
+  function markNew(urls, authoritative) {
+    var nums = Object.keys(urls || {}).sort(function (a, b) { return parseInt(a, 10) - parseInt(b, 10); });
+    var seen = null;
+    try {
+      var raw = window.localStorage.getItem(SEEN_KEY);
+      seen = raw ? JSON.parse(raw) : null;
+    } catch (e) {}
+    var haveSeen = Object.prototype.toString.call(seen) === '[object Array]';
+    var fresh = [];
+    if (haveSeen) {
+      nums.forEach(function (n) { if (seen.indexOf(String(n)) === -1) fresh.push(String(n)); });
+    }
+    if (authoritative) {
+      try { window.localStorage.setItem(SEEN_KEY, JSON.stringify(nums)); } catch (e) {}
+    }
+    if (!fresh.length) return;
+
+    fresh.forEach(function (num) {
+      var tag = document.querySelector('.entry .tag[data-num="' + num + '"]');
+      var row = tag ? tag.closest('.entry') : null;
+      if (!row) return;
+      var foot = row.querySelector('.entry-foot');
+      if (!foot || foot.querySelector('.tag-new')) return;
+      var pill = document.createElement('span');
+      pill.className = 'tag tag-new';
+      pill.textContent = EN ? 'New' : 'جديد';
+      foot.insertBefore(pill, foot.firstChild);
+    });
+
+    var note = document.querySelector('.library-note');
+    if (note && !document.querySelector('.library-new')) {
+      var line = document.createElement('p');
+      line.className = 'library-new';
+      line.textContent = newLine(fresh.length);
+      note.parentNode.insertBefore(line, note.nextSibling);
+    }
   }
 })();
 
