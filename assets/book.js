@@ -98,8 +98,8 @@
   var note = document.createElement('p');
   note.className = 'bk-fb-note';
   note.textContent = en
-    ? 'The opening date of each book follows a guidance study plan from the chef in charge, published on his personal Facebook page. To know when a book opens, tap the Follow button below.'
-    : 'ميعاد فتح الكتاب سيكون حسب خطة استرشادية تعليمية من الشيف المسؤول خلال صفحته الشخصية على فيسبوك. لمعرفة ميعاد فتح الكتاب اضغط على زر المتابعة أدناه.';
+    ? 'The opening date of each book follows a teaching plan from the chef in charge, and is announced on his personal Facebook page. To know when a book opens, tap the Follow button below.'
+    : 'ميعاد فتح الكتاب هيكون حسب خطة تعليمية من الشيف المسؤول، ويعلن عنه على صفحته الشخصية على فيسبوك. لمعرفة ميعاد فتح الكتاب اضغط على زر المتابعة أدناه.';
   var a = document.createElement('a');
   a.className = 'bk-fb-btn';
   a.href = 'https://www.facebook.com/Abomawada5star';
