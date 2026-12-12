@@ -108,6 +108,45 @@ function cacheFirst(request) {
   });
 }
 
+/* ---------- إشعارات الكتب الجديدة (Web Push) ----------
+   بتوصل من الـWorker المجاني لما كتاب يتفتح. مفيش أي علاقة ليها بفتح
+   أو قفل الكتب: الإشعار بيقول بس إن فيه كتاب جديد اتفتح. */
+self.addEventListener('push', function (event) {
+  var data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) {}
+  var title = data.title || 'مكتبة الشيف محمد المختار';
+  var body = data.body || 'فيه جديد في المكتبة.';
+  var url = data.url || '/index.html#books';
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body: body,
+      icon: '/assets/icons/icon-192.png',
+      badge: '/assets/icons/icon-192.png',
+      dir: 'rtl',
+      lang: 'ar',
+      tag: data.tag || 'library',
+      data: { url: url }
+    })
+  );
+});
+
+self.addEventListener('notificationclick', function (event) {
+  event.notification.close();
+  var url = (event.notification.data && event.notification.data.url) || '/index.html#books';
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+      for (var i = 0; i < list.length; i++) {
+        var c = list[i];
+        if (c.url.indexOf(self.location.origin) === 0 && 'focus' in c) {
+          if ('navigate' in c) { try { c.navigate(url); } catch (e) {} }
+          return c.focus();
+        }
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(url);
+    })
+  );
+});
+
 self.addEventListener('fetch', function (event) {
   var request = event.request;
 

@@ -226,6 +226,152 @@
       });
     }
   }
+  /* ---------- 4) إشعار الكتب الجديدة ----------
+     بيظهر مرة واحدة جوه التطبيق المتثبت على صفحة المكتبة، وبيسأل لوحده.
+     الاشتراك بيتحفظ في الـWorker المجاني، ومفيش أي علاقة ليه بفتح أو قفل الكتب. */
+  var PUSH_URL = 'https://book-push.almokhtar5star.workers.dev';
+  var VAPID_PUBLIC = 'BO3odRAI7v6U2AcXMpQztOyFdKRWYMBu1V22hnIUUwPz0iD-ejHvfmhAoY5gq0JuhuS1leLWV3s35iFKmQreu-w';
+  var ASKED_KEY = 'push-asked';
+
+  function pushAsked() {
+    try { return window.localStorage.getItem(ASKED_KEY) === '1'; } catch (e) { return true; }
+  }
+
+  function pushMarkAsked() {
+    try { window.localStorage.setItem(ASKED_KEY, '1'); } catch (e) {}
+  }
+
+  function keyToBytes(b64) {
+    var pad = '===='.slice(0, (4 - (b64.length % 4)) % 4);
+    var s2 = (b64 + pad).replace(/-/g, '+').replace(/_/g, '/');
+    var raw = atob(s2);
+    var out = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i);
+    return out;
+  }
+
+  var PT = isEn
+    ? {
+        title: 'Get new-book notifications?',
+        note: 'We will tell you when a new book opens in the library. Nothing else.',
+        yes: 'Turn on',
+        later: 'Not now',
+        done: 'Done. You will hear from us when a new book opens.',
+        denied: 'Notifications are turned off in your browser settings.'
+      }
+    : {
+        title: 'توصلك إشعارات الكتب الجديدة؟',
+        note: 'هنبعتلك إشعار لما كتاب جديد يتفتح في المكتبة. مفيش رسايل تانية.',
+        yes: 'فعّل الإشعارات',
+        later: 'مش دلوقتي',
+        done: 'تم. هنبعتلك إشعار لما كتاب جديد يتفتح.',
+        denied: 'الإشعارات مقفولة من إعدادات المتصفح.'
+      };
+
+  function subscribePush() {
+    return navigator.serviceWorker.ready.then(function (reg) {
+      return reg.pushManager.getSubscription().then(function (existing) {
+        if (existing) return existing;
+        return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyToBytes(VAPID_PUBLIC) });
+      });
+    }).then(function (sub) {
+      return fetch(PUSH_URL + '/subscribe', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(sub)
+      });
+    });
+  }
+
+  function showPushAsk() {
+    if (!('Notification' in window) || !('serviceWorker' in navigator) || !navigator.serviceWorker) return;
+    if (!('PushManager' in window)) return;
+    if (!document.querySelector('.library')) return;
+    if (!isStandalone()) return;
+    if (Notification.permission !== 'default') return;
+    if (pushAsked()) return;
+    if (document.querySelector('.pwa-push')) return;
+
+    var box = document.createElement('div');
+    box.className = 'pwa-push';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-label', PT.title);
+
+    var text = document.createElement('div');
+    text.className = 'pwa-push__text';
+    var t = document.createElement('span');
+    t.className = 'pwa-push__title';
+    t.textContent = PT.title;
+    var n = document.createElement('span');
+    n.className = 'pwa-push__note';
+    n.textContent = PT.note;
+    text.appendChild(t);
+    text.appendChild(n);
+
+    var actions = document.createElement('div');
+    actions.className = 'pwa-push__actions';
+    var yes = document.createElement('button');
+    yes.type = 'button';
+    yes.className = 'pwa-push__yes';
+    yes.textContent = PT.yes;
+    var later = document.createElement('button');
+    later.type = 'button';
+    later.className = 'pwa-push__later';
+    later.textContent = PT.later;
+    actions.appendChild(yes);
+    actions.appendChild(later);
+
+    box.appendChild(text);
+    box.appendChild(actions);
+    document.body.appendChild(box);
+
+    function close(ms) {
+      window.setTimeout(function () {
+        if (box && box.parentNode) box.parentNode.removeChild(box);
+      }, ms || 0);
+    }
+
+    yes.addEventListener('click', function () {
+      yes.disabled = true;
+      Notification.requestPermission().then(function (res) {
+        if (res !== 'granted') {
+          n.textContent = PT.denied;
+          pushMarkAsked();
+          close(2600);
+          return;
+        }
+        return subscribePush().then(function () {
+          t.textContent = PT.done;
+          n.textContent = '';
+          pushMarkAsked();
+          close(3200);
+        }).catch(function () {
+          pushMarkAsked();
+          close(0);
+        });
+      }).catch(function () {
+        pushMarkAsked();
+        close(0);
+      });
+    });
+
+    later.addEventListener('click', function () {
+      pushMarkAsked();
+      close(0);
+    });
+  }
+
+  if (document.querySelector('.library')) {
+    window.addEventListener('load', function () {
+      window.setTimeout(showPushAsk, 1500);
+      /* خفيف: بيخلّي الـWorker يبص على إصدارات GitHub ويبعت إشعار لو فيه
+         كتاب جديد. الـWorker بيتأكد بنفسه، فالتكرار مش بيبعت مرتين. */
+      try {
+        fetch(PUSH_URL + '/sync', { method: 'GET', mode: 'cors', cache: 'no-store' }).catch(function () {});
+      } catch (e) {}
+    });
+  }
+
   /* ---------- 3) الوضع الليلي ---------- */
   var THEME_KEY = 'theme';
   var TT = isEn
