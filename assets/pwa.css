@@ -104,7 +104,7 @@
 /* ---------- بطاقة التثبيت الثابتة (الصفحة الرئيسية) ---------- */
 .pwa-card {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 16px;
   max-width: 640px;
   margin: 34px auto 0;
@@ -123,6 +123,7 @@
   border-radius: 13px;
   flex: 0 0 auto;
   display: block;
+  margin-top: 2px;
 }
 
 .pwa-card__body { flex: 1 1 auto; min-width: 0; }
@@ -137,22 +138,23 @@
 }
 
 .pwa-card__sub {
-  margin: 2px 0 0;
+  margin: 3px 0 0;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--muted);
 }
 
 /* السطر اللي بيظهر بعد ما يدوس الزرار لما كروم مش باعت التثبيت */
 .pwa-card__note {
-  margin: 6px 0 0;
+  margin: 8px 0 0;
   font-size: 13.5px;
   line-height: 1.6;
   color: var(--copper-dim);
 }
 
 .pwa-card__btn {
-  flex: 0 0 auto;
+  display: inline-block;
+  margin-top: 12px;
   font-family: var(--serif);
   font-size: 15px;
   line-height: 1.2;
@@ -175,7 +177,8 @@
 }
 
 @media (max-width: 560px) {
-  .pwa-card { flex-wrap: wrap; gap: 12px; padding: 14px; }
+  .pwa-card { gap: 12px; padding: 14px; }
+  .pwa-card__icon { width: 52px; height: 52px; border-radius: 12px; }
   .pwa-card__btn { width: 100%; }
 }
 
