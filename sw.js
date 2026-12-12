@@ -8,7 +8,7 @@
    ============================================================ */
 'use strict';
 
-var VERSION = 'v3';
+var VERSION = 'v4';
 var SHELL = 'chef-shell-' + VERSION;
 var PAGES = 'chef-pages-' + VERSION;
 var FILES = 'chef-files-' + VERSION;
@@ -18,6 +18,7 @@ var PRECACHE = [
   '/offline.html',
   '/assets/style.css',
   '/assets/pwa.css',
+  '/assets/theme.js',
   '/manifest.json',
   '/assets/icons/icon-192.png'
 ];
@@ -125,6 +126,12 @@ self.addEventListener('fetch', function (event) {
   if (request.mode === 'navigate') {
     event.respondWith(networkFirst(request));
     refreshShell();
+    return;
+  }
+
+  /* ملف صغير بيحدد الوضع الليلي قبل الرسم: من الكاش على طول عشان مفيش لمعة. */
+  if (url.pathname === '/assets/theme.js') {
+    event.respondWith(cacheFirst(request));
     return;
   }
 

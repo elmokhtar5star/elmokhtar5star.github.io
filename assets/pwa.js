@@ -226,4 +226,71 @@
       });
     }
   }
+  /* ---------- 3) الوضع الليلي ---------- */
+  var THEME_KEY = 'theme';
+  var TT = isEn
+    ? { toDark: 'Night', toLight: 'Day', labelDark: 'Switch to night mode', labelLight: 'Switch to day mode' }
+    : { toDark: 'ليلي', toLight: 'نهاري', labelDark: 'تحويل للوضع الليلي', labelLight: 'تحويل للوضع النهاري' };
+
+  function themeNow() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  }
+
+  function themeApply(mode) {
+    document.documentElement.setAttribute('data-theme', mode);
+    document.documentElement.style.colorScheme = mode;
+  }
+
+  var themeBtn = null;
+
+  var ICON_MOON = '<svg class="theme-toggle__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<path d="M20.2 14.6A8.6 8.6 0 1 1 9.4 3.8a6.9 6.9 0 0 0 10.8 10.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+  var ICON_SUN = '<svg class="theme-toggle__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+    '<circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"/>' +
+    '<path d="M12 2.8v2.1M12 19.1v2.1M4.9 12H2.8M21.2 12h-2.1M6.6 6.6 5.1 5.1M18.9 18.9l-1.5-1.5M17.4 6.6l1.5-1.5M5.1 18.9l1.5-1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
+
+  function themePaint() {
+    if (!themeBtn) return;
+    var dark = themeNow() === 'dark';
+    themeBtn.innerHTML = (dark ? ICON_SUN : ICON_MOON) + '<span class="theme-toggle__txt"></span>';
+    var label = themeBtn.querySelector('.theme-toggle__txt');
+    if (label) label.textContent = dark ? TT.toLight : TT.toDark;
+    themeBtn.setAttribute('aria-label', dark ? TT.labelLight : TT.labelDark);
+    themeBtn.setAttribute('title', dark ? TT.labelLight : TT.labelDark);
+    themeBtn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+  }
+
+  var themeNav = document.querySelector('nav.site-nav');
+  if (themeNav) {
+    themeBtn = document.createElement('button');
+    themeBtn.type = 'button';
+    themeBtn.className = 'theme-toggle';
+    themeBtn.addEventListener('click', function () {
+      var next = themeNow() === 'dark' ? 'light' : 'dark';
+      themeApply(next);
+      try { window.localStorage.setItem(THEME_KEY, next); } catch (e) {}
+      themePaint();
+    });
+    themePaint();
+    var themeSw = themeNav.querySelector('.lang-switch');
+    if (themeSw) themeNav.insertBefore(themeBtn, themeSw);
+    else themeNav.appendChild(themeBtn);
+  }
+
+  /* لو المستخدم لسه ما اختارش بنفسه، بنمشي ورا إعداد الجهاز لو اتغيّر */
+  try {
+    if (window.matchMedia) {
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      var onSystemTheme = function (e) {
+        var saved = null;
+        try { saved = window.localStorage.getItem(THEME_KEY); } catch (err) {}
+        if (saved === 'dark' || saved === 'light') return;
+        themeApply(e.matches ? 'dark' : 'light');
+        themePaint();
+      };
+      if (mq.addEventListener) mq.addEventListener('change', onSystemTheme);
+      else if (mq.addListener) mq.addListener(onSystemTheme);
+    }
+  } catch (e) {}
+
 })();

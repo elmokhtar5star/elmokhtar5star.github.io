@@ -118,3 +118,39 @@
   box.appendChild(a);
   share.parentNode.insertBefore(box, share.nextSibling);
 })();
+
+/* مشاركة الكتاب من زر المشاركة الأصلي في الموبايل (نفس لينك الصفحة + اسم الكتاب)،
+   والصورة الجاهزة للنشر — الاتنين بيتضافوا فوق صف المشاركة الموجود،
+   وروابط واتساب/فيسبوك/نسخ اللينك بتفضل زي ما هي لو الجهاز مش بيدعم المشاركة الأصلية. */
+(function () {
+  var share = document.querySelector('.bk-share');
+  if (!share) return;
+  var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  var titleEl = document.querySelector('.bk-title');
+  var bookTitle = (titleEl ? titleEl.textContent : document.title || '').replace(/\s+/g, ' ').trim();
+  var pageUrl = location.href;
+
+  if (typeof navigator.share === 'function') {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'bk-share-primary';
+    btn.textContent = en ? 'Share' : 'مشاركة';
+    btn.addEventListener('click', function () {
+      var data = { title: bookTitle, text: bookTitle, url: pageUrl };
+      var p;
+      try { p = navigator.share(data); } catch (e) { return; }
+      if (p && typeof p.catch === 'function') p.catch(function () {});
+    });
+    share.insertBefore(btn, share.firstChild);
+  }
+
+  var m = location.pathname.match(/\/book\/(\d{1,2})\.html$/);
+  if (!m) return;
+  var num = String(parseInt(m[1], 10));
+  var a = document.createElement('a');
+  a.className = 'bk-share-poster';
+  a.href = '/posters/' + ('0' + num).slice(-2) + '.jpg';
+  a.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '.jpg');
+  a.textContent = en ? 'Book image' : 'صورة الكتاب للنشر';
+  share.appendChild(a);
+})();
