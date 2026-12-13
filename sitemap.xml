@@ -92,7 +92,11 @@
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/86-84.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/87-85.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/88-86.webp</image:loc></image:image>
-  </url>
+  
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/47-91.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/43-92.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/46-93.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/44-94.webp</image:loc></image:image></url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/</loc>
     <lastmod>2026-12-09</lastmod>
@@ -1639,5 +1643,69 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/90.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/90.html"/>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/43-90.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/book/91.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/91.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/91.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/91.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/47-91.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/en/book/91.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/91.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/91.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/91.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/47-91.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/book/92.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/92.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/92.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/92.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/43-92.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/en/book/92.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/92.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/92.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/92.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/43-92.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/book/93.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/93.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/93.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/93.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/46-93.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/en/book/93.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/93.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/93.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/93.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/46-93.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/book/94.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/94.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/94.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/94.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/44-94.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/en/book/94.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/94.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/94.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/94.html"/>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/44-94.webp</image:loc></image:image>
   </url>
 </urlset>
