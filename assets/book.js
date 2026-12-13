@@ -26,8 +26,8 @@
   if (!el) return;
   var ar = (document.documentElement.lang || '').indexOf('ar') === 0;
   el.textContent = ar
-    ? 'الكتاب جزء من مكتبة ٩٠ مرجعًا في فنون الطهي والضيافة، هدية لوجه الله.'
-    : 'This book is part of a library of 90 reference books on culinary arts and hospitality, a gift.';
+    ? 'الكتاب جزء من مكتبة ٩٤ مرجعًا في فنون الطهي والضيافة، هدية لوجه الله.'
+    : 'This book is part of a library of 94 reference books on culinary arts and hospitality, a gift.';
 })();
 
 /* open state: when a published GitHub release exists for this book number,
