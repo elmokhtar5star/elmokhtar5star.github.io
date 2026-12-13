@@ -91,6 +91,14 @@ window.BOOK_DETAILS = {
   "88": "Applied HACCP: the hazard analysis and critical control points system step by step, with practical plans for hotel and restaurant kitchens, ready-made forms, audit checklists and exam questions.",
   "89": "Healthy Nutrition & Diet Menus: calculated calories, a balanced plate, smart substitutes and a healthy buffet, with references from WHO, EFSA and ADA, and ready diet menus.",
   "90": "Global Culinary Terminology A–Z: an Arabic, English, French and Italian glossary with correct pronunciation, precise meaning and kitchen and service usage, across cuts, sauces, pastry and safety.",
+  "91": "Plate Presentation & Food Photography: plating rules and balance on the plate, plating tools, building a plate step by step, and lighting, composition and dish photography for menus and social media.",
+  "92": "Professional Knives & Cutting: knife types, steel, angle, sharpening and care; the classic cuts; cutting meat, poultry, fish and vegetables; yield and quality, with model questions and answers.",
+  "93": "Global Sauces, Stocks & Soups: stocks first, then thickening, the mother sauces and their derivatives, and classic and world soups, in quantities for ten with declared halal substitutes.",
+  "94": "Kitchen Organization & Team Work: the brigade system, kitchen layout and workflow, mise en place, prep lists and production planning, service communication, leadership and training.",
+  "95": "Global Salads & Sandwiches: leaves, vegetables, proteins, grains and cheeses; dressing rules and eight dressings for ten; classic, composed, Levantine, Asian, grain, deli and warm salads; sandwich and bread anatomy and spreads, in quantities for ten with declared halal substitutes.",
+  "96": "Global Breakfast & Brunch: the philosophy of the hotel breakfast and its types, menu planning and balance, eggs, pancakes, waffles and pastries, live stations and buffets, and the pies of Egypt, the Levant, Turkey, Morocco, the Gulf and Yemen.",
+  "97": "Food Menus & Menu Design: menu types and hotel outlets, concept and menu structure, menu engineering and the calculated matrix, cost, return and pricing, allergens and halal, buffet, banqueting and the digital menu.",
+  "98": "Kitchen Quality Management & Audit: ISO 9001 concepts and the improvement cycle, ISO 22000 and the food safety system, prerequisite programmes (PRPs), HACCP plan auditing and critical limits, non-conformity, CAPA and KPIs.",
 };
 
 /* Interface strings the shared script reads (see assets/app.js). */
