@@ -1,0 +1,20 @@
+name: apply-fix
+on: push
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit
+        run: |
+          shopt -s nullglob
+          zips=(*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "no package"; exit 0; fi
+          for z in "${zips[@]}"; do python3 -c "import sys,zipfile; zipfile.ZipFile(sys.argv[1]).extractall('.')" "$z"; rm "$z"; done
+          git config user.name site-fix
+          git config user.email site-fix@users.noreply.github.com
+          git add -A
+          git commit -m "Clickable book cards" || true
+          git push
