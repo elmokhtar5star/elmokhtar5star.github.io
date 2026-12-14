@@ -692,3 +692,9 @@ a.tag-live:hover { color: var(--copper-dim); border-color: var(--copper); }
 .bk-fb-btn { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-size: 15px; padding: 10px 20px; border: 1px solid var(--copper-soft); border-radius: 2px; color: #fdf7ec; background: transparent; text-decoration: none; transition: background .18s ease, border-color .18s ease; }
 .bk-fb-btn:hover { background: rgba(207,138,85,.2); border-color: #f0b478; color: #fff; }
 .bk-fb-btn svg { width: 11px; height: 17px; fill: currentColor; flex: none; }
+
+/* ---------- clickable book cards: cover and title link to the book page ---------- */
+.entry-cover-link { flex: none; width: 62px; display: block; }
+a.entry-title { text-decoration: none; color: inherit; }
+a.entry-title:hover { text-decoration: underline; }
+@media (max-width: 560px) { .entry-cover-link { width: 60px; } }
