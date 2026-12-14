@@ -35,7 +35,7 @@
    exactly as written (closed). */
 (function () {
   var st = document.querySelector('.bk-status');
-  var m = location.pathname.match(/\/book\/(\d{1,2})\.html$/);
+  var m = location.pathname.match(/\/book\/(\d{1,3})\.html$/);
   if (!st || !m || typeof fetch !== 'function') return;
   var num = String(parseInt(m[1], 10));
   var ar = (document.documentElement.lang || '').indexOf('ar') === 0;
@@ -66,7 +66,7 @@
     var url = '';
     (list || []).forEach(function (rel) {
       if (!rel || rel.draft || url) return;
-      var t = digits(rel.tag_name).match(/(\d{1,2})\s*$/);
+      var t = digits(rel.tag_name).match(/(\d{1,3})\s*$/);
       var asset = (rel.assets || [])[0];
       if (t && String(parseInt(t[1], 10)) === num && asset && asset.browser_download_url) url = asset.browser_download_url;
     });
@@ -144,19 +144,19 @@
     share.insertBefore(btn, share.firstChild);
   }
 
-  var m = location.pathname.match(/\/book\/(\d{1,2})\.html$/);
+  var m = location.pathname.match(/\/book\/(\d{1,3})\.html$/);
   if (!m) return;
   var num = String(parseInt(m[1], 10));
   var a = document.createElement('a');
   a.className = 'bk-share-poster';
-  a.href = '/posters/' + ('0' + num).slice(-2) + '.jpg';
+  a.href = '/posters/' + (num.length < 2 ? '0' + num : num) + '.jpg';
   a.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '.jpg');
   a.textContent = en ? 'Book image' : 'صورة الكتاب للنشر';
   share.appendChild(a);
 
   var story = document.createElement('a');
   story.className = 'bk-share-poster bk-share-poster--story';
-  story.href = '/posters/' + ('0' + num).slice(-2) + '-story.jpg';
+  story.href = '/posters/' + (num.length < 2 ? '0' + num : num) + '-story.jpg';
   story.setAttribute('download', (en ? 'book-' : 'kitab-') + num + '-story.jpg');
   story.textContent = en ? 'Story 1080×1350' : 'ستوري ١٠٨٠×١٣٥٠';
   share.appendChild(story);
