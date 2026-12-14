@@ -1,0 +1,19 @@
+name: apply-fix
+on: push
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit
+        run: |
+          if [ ! -f 4-sitefix.zip ]; then echo "no package"; exit 0; fi
+          python3 -c "import zipfile; zipfile.ZipFile('4-sitefix.zip').extractall('.')"
+          rm 4-sitefix.zip
+          git config user.name site-fix
+          git config user.email site-fix@users.noreply.github.com
+          git add -A
+          git commit -m "Posters 87-101 and site fixes"
+          git push
