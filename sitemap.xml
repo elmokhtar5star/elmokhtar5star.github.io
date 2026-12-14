@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://elmokhtar5star.github.io/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/"/>
@@ -91,7 +91,7 @@
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/85-83.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/86-84.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/87-85.webp</image:loc></image:image>
-    <image:image><image:loc>https://elmokhtar5star.github.io/covers/88-86.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/92-86.webp</image:loc></image:image>
   
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/47-91.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/43-92.webp</image:loc></image:image>
@@ -99,7 +99,7 @@
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/44-94.webp</image:loc></image:image></url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/"/>
@@ -188,25 +188,39 @@
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/85-83.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/86-84.webp</image:loc></image:image>
     <image:image><image:loc>https://elmokhtar5star.github.io/covers/87-85.webp</image:loc></image:image>
-    <image:image><image:loc>https://elmokhtar5star.github.io/covers/88-86.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/92-86.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/press.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/press.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/press.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/press.html"/>
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/press.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/press.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/press.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/press.html"/>
   </url>
   <url>
+    <loc>https://elmokhtar5star.github.io/contact.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/contact.html"/>
+  </url>
+  <url>
+    <loc>https://elmokhtar5star.github.io/en/contact.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/contact.html"/>
+  </url>
+  <url>
     <loc>https://elmokhtar5star.github.io/book/1.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/1.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/1.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/1.html"/>
@@ -214,7 +228,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/1.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/1.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/1.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/1.html"/>
@@ -222,7 +236,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/2.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/2.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/2.html"/>
@@ -230,7 +244,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/2.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/2.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/2.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/2.html"/>
@@ -238,7 +252,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/3.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/3.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/3.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/3.html"/>
@@ -246,7 +260,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/3.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/3.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/3.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/3.html"/>
@@ -254,7 +268,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/4.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/4.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/4.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/4.html"/>
@@ -262,7 +276,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/4.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/4.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/4.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/4.html"/>
@@ -270,7 +284,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/5.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/5.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/5.html"/>
@@ -278,7 +292,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/5.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/5.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/5.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/5.html"/>
@@ -286,7 +300,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/6.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/6.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/6.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/6.html"/>
@@ -294,7 +308,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/6.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/6.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/6.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/6.html"/>
@@ -302,7 +316,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/7.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/7.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/7.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/7.html"/>
@@ -310,7 +324,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/7.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/7.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/7.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/7.html"/>
@@ -318,7 +332,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/8.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/8.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/8.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/8.html"/>
@@ -326,7 +340,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/8.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/8.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/8.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/8.html"/>
@@ -334,7 +348,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/9.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/9.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/9.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/9.html"/>
@@ -342,7 +356,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/9.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/9.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/9.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/9.html"/>
@@ -350,7 +364,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/10.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/10.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/10.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/10.html"/>
@@ -358,7 +372,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/10.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/10.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/10.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/10.html"/>
@@ -366,7 +380,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/11.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/11.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/11.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/11.html"/>
@@ -374,7 +388,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/11.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/11.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/11.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/11.html"/>
@@ -382,7 +396,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/12.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/12.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/12.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/12.html"/>
@@ -390,7 +404,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/12.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/12.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/12.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/12.html"/>
@@ -398,7 +412,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/13.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/13.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/13.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/13.html"/>
@@ -406,7 +420,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/13.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/13.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/13.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/13.html"/>
@@ -414,7 +428,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/14.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/14.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/14.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/14.html"/>
@@ -422,7 +436,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/14.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/14.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/14.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/14.html"/>
@@ -430,7 +444,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/15.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/15.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/15.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/15.html"/>
@@ -438,7 +452,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/15.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/15.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/15.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/15.html"/>
@@ -446,7 +460,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/16.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/16.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/16.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/16.html"/>
@@ -454,7 +468,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/16.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/16.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/16.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/16.html"/>
@@ -462,7 +476,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/17.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/17.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/17.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/17.html"/>
@@ -470,7 +484,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/17.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/17.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/17.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/17.html"/>
@@ -478,7 +492,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/18.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/18.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/18.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/18.html"/>
@@ -486,7 +500,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/18.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/18.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/18.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/18.html"/>
@@ -494,7 +508,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/19.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/19.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/19.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/19.html"/>
@@ -502,7 +516,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/19.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/19.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/19.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/19.html"/>
@@ -510,7 +524,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/20.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/20.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/20.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/20.html"/>
@@ -518,7 +532,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/20.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/20.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/20.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/20.html"/>
@@ -526,7 +540,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/21.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/21.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/21.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/21.html"/>
@@ -534,7 +548,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/21.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/21.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/21.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/21.html"/>
@@ -542,7 +556,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/22.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/22.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/22.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/22.html"/>
@@ -550,7 +564,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/22.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/22.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/22.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/22.html"/>
@@ -558,7 +572,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/23.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/23.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/23.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/23.html"/>
@@ -566,7 +580,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/23.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/23.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/23.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/23.html"/>
@@ -574,7 +588,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/24.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/24.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/24.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/24.html"/>
@@ -582,7 +596,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/24.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/24.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/24.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/24.html"/>
@@ -590,7 +604,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/25.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/25.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/25.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/25.html"/>
@@ -598,7 +612,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/25.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/25.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/25.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/25.html"/>
@@ -606,7 +620,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/26.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/26.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/26.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/26.html"/>
@@ -614,7 +628,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/26.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/26.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/26.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/26.html"/>
@@ -622,7 +636,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/27.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/27.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/27.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/27.html"/>
@@ -630,7 +644,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/27.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/27.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/27.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/27.html"/>
@@ -638,7 +652,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/28.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/28.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/28.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/28.html"/>
@@ -646,7 +660,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/28.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/28.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/28.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/28.html"/>
@@ -654,7 +668,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/29.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/29.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/29.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/29.html"/>
@@ -662,7 +676,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/29.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/29.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/29.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/29.html"/>
@@ -670,7 +684,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/30.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/30.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/30.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/30.html"/>
@@ -678,7 +692,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/30.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/30.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/30.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/30.html"/>
@@ -686,7 +700,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/31.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/31.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/31.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/31.html"/>
@@ -694,7 +708,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/31.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/31.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/31.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/31.html"/>
@@ -702,7 +716,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/32.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/32.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/32.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/32.html"/>
@@ -710,7 +724,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/32.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/32.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/32.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/32.html"/>
@@ -718,7 +732,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/33.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/33.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/33.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/33.html"/>
@@ -726,7 +740,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/33.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/33.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/33.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/33.html"/>
@@ -734,7 +748,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/34.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/34.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/34.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/34.html"/>
@@ -742,7 +756,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/34.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/34.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/34.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/34.html"/>
@@ -750,7 +764,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/35.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/35.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/35.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/35.html"/>
@@ -758,7 +772,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/35.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/35.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/35.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/35.html"/>
@@ -766,7 +780,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/36.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/36.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/36.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/36.html"/>
@@ -774,7 +788,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/36.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/36.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/36.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/36.html"/>
@@ -782,7 +796,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/37.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/37.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/37.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/37.html"/>
@@ -790,7 +804,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/37.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/37.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/37.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/37.html"/>
@@ -798,7 +812,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/38.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/38.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/38.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/38.html"/>
@@ -806,7 +820,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/38.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/38.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/38.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/38.html"/>
@@ -814,7 +828,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/39.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/39.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/39.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/39.html"/>
@@ -822,7 +836,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/39.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/39.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/39.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/39.html"/>
@@ -830,7 +844,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/40.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/40.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/40.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/40.html"/>
@@ -838,7 +852,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/40.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/40.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/40.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/40.html"/>
@@ -846,7 +860,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/41.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/41.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/41.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/41.html"/>
@@ -854,7 +868,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/41.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/41.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/41.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/41.html"/>
@@ -862,7 +876,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/42.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/42.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/42.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/42.html"/>
@@ -870,7 +884,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/42.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/42.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/42.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/42.html"/>
@@ -878,7 +892,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/43.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/43.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/43.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/43.html"/>
@@ -886,7 +900,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/43.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/43.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/43.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/43.html"/>
@@ -894,7 +908,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/44.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/44.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/44.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/44.html"/>
@@ -902,7 +916,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/44.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/44.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/44.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/44.html"/>
@@ -910,7 +924,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/45.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/45.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/45.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/45.html"/>
@@ -918,7 +932,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/45.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/45.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/45.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/45.html"/>
@@ -926,7 +940,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/46.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/46.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/46.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/46.html"/>
@@ -934,7 +948,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/46.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/46.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/46.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/46.html"/>
@@ -942,7 +956,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/47.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/47.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/47.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/47.html"/>
@@ -950,7 +964,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/47.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/47.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/47.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/47.html"/>
@@ -958,7 +972,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/48.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/48.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/48.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/48.html"/>
@@ -966,7 +980,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/48.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/48.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/48.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/48.html"/>
@@ -974,7 +988,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/49.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/49.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/49.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/49.html"/>
@@ -982,7 +996,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/49.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/49.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/49.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/49.html"/>
@@ -990,7 +1004,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/50.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/50.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/50.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/50.html"/>
@@ -998,7 +1012,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/50.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/50.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/50.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/50.html"/>
@@ -1006,7 +1020,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/51.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/51.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/51.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/51.html"/>
@@ -1014,7 +1028,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/51.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/51.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/51.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/51.html"/>
@@ -1022,7 +1036,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/52.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/52.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/52.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/52.html"/>
@@ -1030,7 +1044,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/52.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/52.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/52.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/52.html"/>
@@ -1038,7 +1052,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/53.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/53.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/53.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/53.html"/>
@@ -1046,7 +1060,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/53.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/53.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/53.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/53.html"/>
@@ -1054,7 +1068,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/54.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/54.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/54.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/54.html"/>
@@ -1062,7 +1076,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/54.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/54.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/54.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/54.html"/>
@@ -1070,7 +1084,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/55.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/55.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/55.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/55.html"/>
@@ -1078,7 +1092,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/55.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/55.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/55.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/55.html"/>
@@ -1086,7 +1100,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/56.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/56.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/56.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/56.html"/>
@@ -1094,7 +1108,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/56.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/56.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/56.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/56.html"/>
@@ -1102,7 +1116,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/57.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/57.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/57.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/57.html"/>
@@ -1110,7 +1124,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/57.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/57.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/57.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/57.html"/>
@@ -1118,7 +1132,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/58.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/58.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/58.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/58.html"/>
@@ -1126,7 +1140,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/58.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/58.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/58.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/58.html"/>
@@ -1134,7 +1148,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/59.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/59.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/59.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/59.html"/>
@@ -1142,7 +1156,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/59.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/59.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/59.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/59.html"/>
@@ -1150,7 +1164,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/60.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/60.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/60.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/60.html"/>
@@ -1158,7 +1172,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/60.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/60.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/60.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/60.html"/>
@@ -1166,7 +1180,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/61.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/61.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/61.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/61.html"/>
@@ -1174,7 +1188,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/61.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/61.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/61.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/61.html"/>
@@ -1182,7 +1196,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/62.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/62.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/62.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/62.html"/>
@@ -1190,7 +1204,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/62.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/62.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/62.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/62.html"/>
@@ -1198,7 +1212,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/63.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/63.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/63.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/63.html"/>
@@ -1206,7 +1220,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/63.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/63.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/63.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/63.html"/>
@@ -1214,7 +1228,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/64.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/64.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/64.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/64.html"/>
@@ -1222,7 +1236,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/64.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/64.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/64.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/64.html"/>
@@ -1230,7 +1244,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/65.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/65.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/65.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/65.html"/>
@@ -1238,7 +1252,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/65.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/65.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/65.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/65.html"/>
@@ -1246,7 +1260,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/66.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/66.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/66.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/66.html"/>
@@ -1254,7 +1268,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/66.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/66.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/66.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/66.html"/>
@@ -1262,7 +1276,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/67.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/67.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/67.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/67.html"/>
@@ -1270,7 +1284,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/67.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/67.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/67.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/67.html"/>
@@ -1278,7 +1292,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/68.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/68.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/68.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/68.html"/>
@@ -1286,7 +1300,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/68.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/68.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/68.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/68.html"/>
@@ -1294,7 +1308,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/69.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/69.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/69.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/69.html"/>
@@ -1302,7 +1316,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/69.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/69.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/69.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/69.html"/>
@@ -1310,7 +1324,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/70.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/70.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/70.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/70.html"/>
@@ -1318,7 +1332,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/70.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/70.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/70.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/70.html"/>
@@ -1326,7 +1340,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/71.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/71.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/71.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/71.html"/>
@@ -1334,7 +1348,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/71.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/71.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/71.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/71.html"/>
@@ -1342,7 +1356,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/72.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/72.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/72.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/72.html"/>
@@ -1350,7 +1364,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/72.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/72.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/72.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/72.html"/>
@@ -1358,7 +1372,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/73.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/73.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/73.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/73.html"/>
@@ -1366,7 +1380,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/73.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/73.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/73.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/73.html"/>
@@ -1374,7 +1388,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/74.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/74.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/74.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/74.html"/>
@@ -1382,7 +1396,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/74.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/74.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/74.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/74.html"/>
@@ -1390,7 +1404,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/75.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/75.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/75.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/75.html"/>
@@ -1398,7 +1412,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/75.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/75.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/75.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/75.html"/>
@@ -1406,7 +1420,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/76.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/76.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/76.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/76.html"/>
@@ -1414,7 +1428,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/76.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/76.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/76.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/76.html"/>
@@ -1422,7 +1436,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/77.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/77.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/77.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/77.html"/>
@@ -1430,7 +1444,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/77.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/77.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/77.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/77.html"/>
@@ -1438,7 +1452,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/78.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/78.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/78.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/78.html"/>
@@ -1446,7 +1460,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/78.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/78.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/78.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/78.html"/>
@@ -1454,7 +1468,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/79.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/79.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/79.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/79.html"/>
@@ -1462,7 +1476,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/79.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/79.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/79.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/79.html"/>
@@ -1470,7 +1484,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/80.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/80.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/80.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/80.html"/>
@@ -1478,7 +1492,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/80.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/80.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/80.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/80.html"/>
@@ -1486,7 +1500,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/81.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/81.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/81.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/81.html"/>
@@ -1494,7 +1508,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/81.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/81.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/81.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/81.html"/>
@@ -1502,7 +1516,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/82.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/82.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/82.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/82.html"/>
@@ -1510,7 +1524,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/82.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/82.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/82.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/82.html"/>
@@ -1518,7 +1532,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/83.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/83.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/83.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/83.html"/>
@@ -1526,7 +1540,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/83.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/83.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/83.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/83.html"/>
@@ -1534,7 +1548,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/84.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/84.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/84.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/84.html"/>
@@ -1542,7 +1556,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/84.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/84.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/84.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/84.html"/>
@@ -1550,7 +1564,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/85.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/85.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/85.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/85.html"/>
@@ -1558,7 +1572,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/85.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/85.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/85.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/85.html"/>
@@ -1566,23 +1580,23 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/86.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/86.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/86.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/86.html"/>
-    <image:image><image:loc>https://elmokhtar5star.github.io/covers/88-86.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/92-86.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/86.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/86.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/86.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/86.html"/>
-    <image:image><image:loc>https://elmokhtar5star.github.io/covers/88-86.webp</image:loc></image:image>
+    <image:image><image:loc>https://elmokhtar5star.github.io/covers/92-86.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/87.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/87.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/87.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/87.html"/>
@@ -1590,7 +1604,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/87.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/87.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/87.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/87.html"/>
@@ -1598,7 +1612,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/88.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/88.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/88.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/88.html"/>
@@ -1606,7 +1620,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/88.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/88.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/88.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/88.html"/>
@@ -1614,7 +1628,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/89.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/89.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/89.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/89.html"/>
@@ -1622,7 +1636,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/89.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/89.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/89.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/89.html"/>
@@ -1630,7 +1644,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/90.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/90.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/90.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/90.html"/>
@@ -1638,7 +1652,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/90.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/90.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/90.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/90.html"/>
@@ -1646,7 +1660,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/91.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/91.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/91.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/91.html"/>
@@ -1654,7 +1668,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/91.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/91.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/91.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/91.html"/>
@@ -1662,7 +1676,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/92.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/92.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/92.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/92.html"/>
@@ -1670,7 +1684,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/92.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/92.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/92.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/92.html"/>
@@ -1678,7 +1692,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/93.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/93.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/93.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/93.html"/>
@@ -1686,7 +1700,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/93.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/93.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/93.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/93.html"/>
@@ -1694,7 +1708,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/94.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/94.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/94.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/94.html"/>
@@ -1702,7 +1716,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/94.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/94.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/94.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/94.html"/>
@@ -1710,7 +1724,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/95.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/95.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/95.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/95.html"/>
@@ -1718,7 +1732,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/95.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/95.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/95.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/95.html"/>
@@ -1726,7 +1740,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/96.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/96.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/96.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/96.html"/>
@@ -1734,7 +1748,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/96.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/96.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/96.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/96.html"/>
@@ -1742,7 +1756,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/97.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/97.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/97.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/97.html"/>
@@ -1750,7 +1764,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/97.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/97.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/97.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/97.html"/>
@@ -1758,7 +1772,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/98.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/98.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/98.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/98.html"/>
@@ -1766,7 +1780,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/98.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/98.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/98.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/98.html"/>
@@ -1774,7 +1788,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/99.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/99.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/99.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/99.html"/>
@@ -1782,7 +1796,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/99.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/99.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/99.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/99.html"/>
@@ -1790,7 +1804,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/100.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/100.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/100.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/100.html"/>
@@ -1798,7 +1812,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/100.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/100.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/100.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/100.html"/>
@@ -1806,7 +1820,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/book/101.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/101.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/101.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/101.html"/>
@@ -1814,7 +1828,7 @@
   </url>
   <url>
     <loc>https://elmokhtar5star.github.io/en/book/101.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elmokhtar5star.github.io/book/101.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://elmokhtar5star.github.io/en/book/101.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elmokhtar5star.github.io/book/101.html"/>

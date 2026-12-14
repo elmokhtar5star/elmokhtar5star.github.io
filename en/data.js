@@ -99,6 +99,9 @@ window.BOOK_DETAILS = {
   "96": "Global Breakfast & Brunch: the philosophy of the hotel breakfast and its types, menu planning and balance, eggs, pancakes, waffles and pastries, live stations and buffets, and the pies of Egypt, the Levant, Turkey, Morocco, the Gulf and Yemen.",
   "97": "Food Menus & Menu Design: menu types and hotel outlets, concept and menu structure, menu engineering and the calculated matrix, cost, return and pricing, allergens and halal, buffet, banqueting and the digital menu.",
   "98": "Kitchen Quality Management & Audit: ISO 9001 concepts and the improvement cycle, ISO 22000 and the food safety system, prerequisite programmes (PRPs), HACCP plan auditing and critical limits, non-conformity, CAPA and KPIs.",
+  "99": "Global Seafood: choosing fish and shellfish and reading freshness, storage, the cold chain, freezing and thawing, filleting and shellfish prep, cooking methods and sauces, and world dishes for ten, with approved food-safety numbers plus station and buffet cards.",
+  "100": "Cheese & Dairy in the Kitchen: types, rennet and the halal rule, safety and storage, the cheese board, cooking and sauces, with approved temperature numbers, listeria and allergen warnings, and exam questions with model answers.",
+  "101": "Classic French Cuisine: the brigade, fonds and stocks, the five mother sauces and their derivatives, classic techniques, meat, poultry, fish and vegetables, French pastry basics, plating and menu building, with cooking cards and a glossary.",
 };
 
 /* Interface strings the shared script reads (see assets/app.js). */
